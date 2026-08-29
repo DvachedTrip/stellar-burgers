@@ -3,3 +3,13 @@ node_modules
 .idea
 dist
 PLAN.md
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Jest
+/coverage/
